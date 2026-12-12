@@ -1,0 +1,8 @@
+npm i react-router-dom
+npm i react-hot-toast
+npm i tailwindcss @tailwindcss/vite
+npm i axios
+npm i jodit-react
+npm i moment
+npm i react-hook-form
+npm i react-icons --save
